@@ -16,7 +16,7 @@ The implementation is built on top of the [`denoising-diffusion-pytorch`](https:
 ## Installation
 
 ```bash
-git clone https://github.com/<your-user>/fus-to-ulm-diffusion.git
+git clone https://github.com/hana-sebia/fus-to-ulm-diffusion.git
 cd fus-to-ulm-diffusion
 pip install -r requirements.txt
 ```
